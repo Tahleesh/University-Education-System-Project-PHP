@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "El Messiri", sans-serif;
+}
+
+.signup-bg{
+    min-height: 100vh;
+    background-image: url(../../../../assist/imge/1000_F_819198706_Ml2oK9kHtAxmwGXzC7gndUO9xwvHozkT.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.signup-box{
+    width: 520px;
+    background: rgba(255, 255, 255, 0.521);
+    backdrop-filter: blur(3px);
+}
+
+.signup-logo{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background:white;
+    border:3px solid #0d6efd;
+    margin-bottom: 15px;
+}
+
+button:hover{
+    transform: scale(1.05);
+    transition:.2s;
+}
+
+@media(max-width:500px){
+    .signup-box{ width:90%; }
+    .signup-logo{ width:120px; height:120px;}
+}
+
+.icon-blue {
+    color: #0A5ED7;
+}
+
+.icon-pink {
+    color: #E6399B;
+}
+
+.icon-purple {
+    color: #7A3EF0;
+}
+
+.icon-green {
+    color: #22A699;
+}

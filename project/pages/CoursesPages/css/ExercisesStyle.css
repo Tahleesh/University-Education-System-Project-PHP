@@ -1,0 +1,231 @@
+ body {
+            font-family: 'El Messiri', sans-serif;
+            background-color: #f0f8ff;
+            padding-bottom: 50px;
+            background: url(../../../assist/imge/mainback.png) no-repeat center/cover fixed;
+            
+        }
+
+        .breadcrumb-box {
+            background: rgba(0, 51, 78, 0.9);
+            border-radius: 15px;
+            padding: 15px 25px;
+            margin: 20px auto;
+            max-width: 95%;
+        }
+
+        .breadcrumb a { color: white !important; font-weight: 600; }
+        .breadcrumb-item.active { color: #ff6b6b !important; font-weight: 700; }
+
+        .page-header {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0, 51, 78, 0.15);
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .page-title { color: #00334e; font-weight: 700; }
+        .page-title i { color: #ff6b6b; margin-right: 10px; }
+
+        .exercise-count {
+            background: #ff6b6b;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .add-btn, .back-btn {
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .add-btn { background: #28a745; color: white; }
+        .back-btn { background: #4dc8ff; color: white; }
+
+        .add-btn:hover { background: #218838; transform: translateY(-3px); }
+        .back-btn:hover { background: #00a8ff; }
+
+        .exercise-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 25px rgba(0, 51, 78, 0.15);
+            border-left: 5px solid #ff6b6b;
+            transition: 0.3s;
+        }
+
+        .exercise-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 51, 78, 0.2);
+        }
+
+        .exercise-number {
+            font-size: 1.2rem;
+            color: #ff6b6b;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .exercise-details {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .detail-box {
+            text-align: center;
+            min-width: 120px;
+        }
+
+        .detail-value { font-size: 1.8rem; font-weight: 700; color: #00334e; }
+        .detail-label { color: #666; }
+
+        .exercise-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .action-btn { padding: 10px 20px; border-radius: 6px; font-weight: 600; text-decoration: none; border: none; }
+
+        .btn-start { background: #28a745; color: white; }
+        .btn-edit  { background: #ffc107; color: black; }
+        .btn-delete{ background: #dc3545; color: white; }
+
+        .btn-start:hover { background: #218838; }
+        .btn-edit:hover  { background: #e0a800; }
+        .btn-delete:hover{ background: #c82333; }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 51, 78, 0.15);
+        }
+
+        .empty-icon { font-size: 4rem; color: #dee2e6; }
+
+        .header-title {
+            color: #00334e;
+            font-weight: 700;
+            font-size: 2.2rem;
+            margin-top: 15px;
+        }
+        
+        
+        .breadcrumb-box {
+            background: rgba(0, 51, 78, 0.9);
+            border-radius: 15px;
+            padding: 15px 25px;
+            margin: 20px auto;
+            max-width: 95%;
+        }
+        
+        .breadcrumb a {
+            color: white !important;
+            font-weight: 600;
+        }
+        
+        .breadcrumb-item.active {
+            color: #4dc8ff !important;
+            font-weight: 700;
+        }
+        
+        
+        .type-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 51, 78, 0.15);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid transparent;
+        }
+        
+        .type-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 51, 78, 0.2);
+        }
+        
+        .midterm-card {
+            border-top: 5px solid #ff6b6b;
+        }
+        
+        .final-card {
+            border-top: 5px solid #4ecdc4;
+        }
+        
+        .type-card:hover.midterm-card {
+            border-color: #ff6b6b;
+        }
+        
+        .type-card:hover.final-card {
+            border-color: #4ecdc4;
+        }
+        
+        .type-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        
+        .midterm-card .type-icon {
+            color: #ff6b6b;
+        }
+        
+        .final-card .type-icon {
+            color: #4ecdc4;
+        }
+        
+        .type-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #00334e;
+        }
+        
+        .type-desc {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 25px;
+            max-width: 300px;
+        }
+        
+        .type-btn {
+            background: #4dc8ff;
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 12px 35px;
+            border-radius: 8px;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 1.1rem;
+        }
+        
+        .type-btn:hover {
+            background: #00a8ff;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(77, 200, 255, 0.3);
+        }

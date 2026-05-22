@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../../../assist/imge/cover.png);
+    background-size: cover;
+    position: relative;
+    font-family: "El Messiri", sans-serif;
+}
+
+.div-1 {
+    background-color: #00aeff;
+    height: 120px;
+    width: 100%;
+    position: relative;
+    padding: 10px;
+}
+
+.h1-1 {
+    margin-left: 20%;
+    margin-top: 40px;
+    color: white;
+
+}
+
+.sin-in {
+    border: 1px solid rgb(17, 1, 245);
+    color: rgb(6, 0, 54);
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    padding: 20px;
+    text-decoration: none;
+    background-color: white;
+    border-radius: 10px;
+    
+}
+
+.sin-up {
+    border: 1px solid rgb(1, 0, 88);
+    color: rgb(7, 0, 48);
+    position: absolute;
+    top: 30px;
+    left: 170px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+
+.div-1-pagelang {
+    margin-left: 92%;
+    margin-top: -70px;
+    width: 70px;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;        
+    color: inherit;               
+}
+
+
+
+

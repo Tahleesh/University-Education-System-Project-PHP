@@ -1,0 +1,65 @@
+body {
+    font-family: "El Messiri", sans-serif;
+    background: url(../../../assist/imge/mainback.png) no-repeat center/cover fixed;
+}
+
+.navbar {
+    background: #028cd5;
+}
+
+.header-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 25px;
+    color: #00334e;
+}
+
+.card-custom {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+    border: 2px solid #028cd5;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.85);
+    text-align: center;
+    padding: 20px;
+}
+
+.card-custom:hover {
+    transform: scale(1.07);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.22);
+}
+
+.icon-style {
+    font-size: 70px;
+    color: #028cd5;
+    margin-bottom: 15px;
+}
+
+.lecture-card {
+    background: rgba(255,255,255,0.9);
+}
+
+.breadcrumb-custom {
+    background: rgba(0, 51, 78, 0.8);
+    backdrop-filter: blur(6px);
+}
+
+
+.breadcrumb {
+    width: fit-content;   
+    margin: 20px auto;    
+}
+
+container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+        }
